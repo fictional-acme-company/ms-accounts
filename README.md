@@ -16,11 +16,15 @@ This service acts as the source of truth for customer accounts. It exposes APIs 
 
 ## Suggested Stack
 
-- Java or Kotlin service runtime
+- Go service runtime
 - RESTful APIs
-- Relational database for account data
-- Message broker for asynchronous events
+- In-memory repository for the simulation scaffold
+- Relational database for account data in a future phase
 - Containerized deployment in staging and production
+
+## Current Implementation
+
+This repository now contains a minimal Go microservice that exposes health and account listing endpoints. It is intentionally lightweight so the project reads like a real service while staying easy to extend.
 
 ## Repository Layout
 
